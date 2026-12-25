@@ -1,0 +1,13 @@
+.env
+.env
+.venv/
+__pycache__/
+output/
+*.log
+
+bot.db
+
+.env
+bot.db
+__pycache__/
+output/
